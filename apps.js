@@ -1,0 +1,12 @@
+console.log('nomes');
+
+let dados = require('./dados')
+console.log(dados.nomes);
+console.log(dados.frutas);
+
+function soma(a,b){
+    return a+b
+
+}
+
+module.export
